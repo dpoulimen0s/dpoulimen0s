@@ -27,6 +27,32 @@ Data scientist based in Athens, Greece.
   <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git">
 </p>
 
+## Data science libraries
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas" title="pandas">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy" title="NumPy">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/matplotlib/matplotlib-original.svg" width="40" height="40" alt="Matplotlib" title="Matplotlib">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow" title="TensorFlow">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" title="PyTorch">
+</p>
+
+## Also working with
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" title="Linux">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code" title="VS Code">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/raspberrypi/raspberrypi-original.svg" width="40" height="40" alt="Raspberry Pi" title="Raspberry Pi">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/arduino/arduino-original.svg" width="40" height="40" alt="Arduino" title="Arduino">
+</p>
+
+## Databases
+<p>
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL">
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mariadb/mariadb-original.svg" width="40" height="40" alt="MariaDB" title="MariaDB">&nbsp;
+</p>
+
 ## Skills
 Machine learning · Deep learning · NLP · Exploratory data analysis · Statistical analysis · Data visualization · SQL · Big data
 
